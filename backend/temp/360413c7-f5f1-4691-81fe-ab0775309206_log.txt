@@ -1,0 +1,6 @@
+STDOUT: Warning: MediaPipe solutions not found. Using fallback head-to-torso estimation.
+Using fallback estimation...
+Success
+
+STDERR: 
+ERROR: None

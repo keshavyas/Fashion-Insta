@@ -1,0 +1,5 @@
+STDOUT: Error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\floodfill.cpp:490: error: (-5:Bad argument) Number of channels in input image must be 1 or 3 in function 'cv::floodFill'
+
+
+STDERR: 
+ERROR: Command failed: python "D:\Fashion-Insta-initial_commit\backend\vton_processor.py" "D:\Fashion-Insta-initial_commit\backend\temp\366610c2-9b28-4cd4-ad60-8b25c8e5fad4_person.jpg" "D:\Fashion-Insta-initial_commit\backend\temp\366610c2-9b28-4cd4-ad60-8b25c8e5fad4_cloth.png" "D:\Fashion-Insta-initial_commit\backend\temp\366610c2-9b28-4cd4-ad60-8b25c8e5fad4_output.jpg"

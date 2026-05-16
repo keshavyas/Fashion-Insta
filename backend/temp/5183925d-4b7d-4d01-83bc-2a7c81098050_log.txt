@@ -1,0 +1,5 @@
+STDOUT: Error: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\imgwarp.cpp:3565: error: (-215:Assertion failed) src.checkVector(2, CV_32F) == 4 && dst.checkVector(2, CV_32F) == 4 in function 'cv::getPerspectiveTransform'
+
+
+STDERR: 
+ERROR: Command failed: python "D:\Fashion-Insta-initial_commit\backend\vton_processor.py" "D:\Fashion-Insta-initial_commit\backend\temp\5183925d-4b7d-4d01-83bc-2a7c81098050_person.jpg" "D:\Fashion-Insta-initial_commit\backend\temp\5183925d-4b7d-4d01-83bc-2a7c81098050_cloth.png" "D:\Fashion-Insta-initial_commit\backend\temp\5183925d-4b7d-4d01-83bc-2a7c81098050_output.jpg"
